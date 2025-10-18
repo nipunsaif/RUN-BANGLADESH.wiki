@@ -1,1 +1,1 @@
-# This is the Homepage of the Run Bangladesh Mobile Application.
+# This is the Homepage of the Run Bangladesh Software.
