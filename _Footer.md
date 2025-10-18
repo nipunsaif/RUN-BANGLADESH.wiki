@@ -1,1 +1,0 @@
-![logo](https://github.com/nipunsaif/Run-Bangladesh/blob/main/designs/logo.jpg)
